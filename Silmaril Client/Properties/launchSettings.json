@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Silmaril Client (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "Silmaril Client (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}

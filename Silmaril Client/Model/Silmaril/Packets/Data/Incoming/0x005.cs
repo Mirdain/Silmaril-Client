@@ -1,0 +1,14 @@
+﻿namespace Silmaril_Client.Model.Silmaril.Packets.Data.Incoming
+{
+    internal class Incoming_0x005
+    {
+        //Packet Rate
+        public static List<Field> Packet { get; } =
+        [
+            new(){ Name = "ID",                 StartByte = 0x00, Type = DataType.bit_,      Bits = 9,                   Description = "Packet Rate" },
+            new(){ Name = "Size",               StartByte = 0x01, Type = DataType.bit_,      Bits = 7,   StartBit = 1,   Description = "Packet Size" },
+            new(){ Name = "Sync",               StartByte = 0x02, Type = DataType.uint16_,                               Description = "Packet Sync" },
+            new(){ Name = "Packet Count",       StartByte = 0x04, Type = DataType.uint32_,                               Description = "Packet Rate Limiting" },
+        ];
+    }
+}
